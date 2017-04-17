@@ -1,7 +1,7 @@
 
 # Project program language
 
-The project is written in c++.
+The project is written in C++.
 
 # Project development environment
 
