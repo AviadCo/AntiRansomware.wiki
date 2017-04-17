@@ -1,6 +1,6 @@
-## The coding style of the project is the default coding style of Visual Studio with the following exceptions:
+The coding style of the project is the default coding style of Visual Studio with the following exceptions:
 
-# For documentation, we use VAssitX tool which helps to navigate in the project and detect bugs easier.
+For documentation, we use VAssitX tool which helps to navigate in the project and detect bugs easier.
 
 The tools homepage is: http://www.wholetomato.com/
 
